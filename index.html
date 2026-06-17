@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the world with WanderVista. Discover premium, customized travel packages, tour guides, and breathtaking destinations. Book your next adventure now!">
+    <title>WanderVista | Explore the World, One Journey at a Time</title>
+    <!-- Google Fonts: Playfair Display for headings & Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for modern icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+         ========================================== -->
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-icon"><i class="fa-solid fa-compass fa-spin-slow"></i></span>
+                <span class="logo-text">Wander<span>Vista</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li><a href="#packages" class="nav-link">Packages</a></li>
+                    <li><a href="#why-choose-us" class="nav-link">Why Us</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-nav-book" id="open-booking-direct">Book Now</button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline"><i class="fa-solid fa-earth-americas"></i> Your Trusted Travel Companion</span>
+                <h1>Explore the World, One Journey at a Time</h1>
+                <p>Discover breathtaking destinations, curated boutique tours, and unforgettable adventures tailored just for your dream experience.</p>
+                <div class="hero-ctas">
+                    <a href="#packages" class="btn btn-primary btn-large">Explore Tours</a>
+                    <button class="btn btn-secondary btn-large" id="hero-book-btn">Book Now</button>
+                </div>
+            </div>
+
+            <!-- Quick Search Bar Widget -->
+            <div class="search-widget">
+                <form id="hero-search-form" class="search-form">
+                    <div class="search-field">
+                        <label for="search-dest"><i class="fa-solid fa-map-pin"></i> Where To?</label>
+                        <select id="search-dest" required>
+                            <option value="" disabled selected>Select destination</option>
+                            <option value="bali">Bali, Indonesia</option>
+                            <option value="switzerland">Swiss Alps, Switzerland</option>
+                            <option value="dubai">Dubai, UAE</option>
+                            <option value="maldives">Maldives Islands</option>
+                            <option value="paris">Paris, France</option>
+                            <option value="japan">Kyoto & Tokyo, Japan</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-date"><i class="fa-regular fa-calendar-days"></i> When?</label>
+                        <input type="date" id="search-date" required>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-guests"><i class="fa-solid fa-user-group"></i> Guests</label>
+                        <input type="number" id="search-guests" min="1" max="10" value="2" required>
+                    </div>
+                    <button type="submit" class="btn btn-accent btn-search">
+                        <i class="fa-solid fa-magnifying-glass"></i> Find Tours
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT US SECTION
+         ========================================== -->
+    <section id="about" class="about-section py-120">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Travelers exploring" class="about-img main-about-img">
+                    <div class="experience-badge">
+                        <span class="badge-num">15+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Who We Are</span>
+                    <h2 class="section-title">Crafting Memorable Journeys Since 2011</h2>
+                    <p class="about-desc">At WanderVista, we believe that travel has the power to transform lives. We don't just sell tours; we curate deeply authentic experiences that connect you with local cultures, breathtaking landscapes, and unforgettable moments.</p>
+                    <p class="about-desc">Our mission is simple: to make world-class travel safe, comfortable, customized, and accessible. Whether you seek high-altitude Alpine adventure, tranquil island luxury, or historic street food crawls, our experienced guides and global networks ensure every detail is flawlessly handled.</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-card">
+                            <span class="stat-number">12k+</span>
+                            <span class="stat-label">Happy Travelers</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Destinations</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfaction Rate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         POPULAR DESTINATIONS
+         ========================================== -->
+    <section id="destinations" class="destinations-section py-120 bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Inspiration</span>
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-intro">Explore our handpicked locations around the globe, selected for their beauty, culture, and unique adventure opportunities.</p>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Bali -->
+                <div class="destination-card" data-id="bali">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali, Indonesia">
+                        <div class="dest-tag">Tropical</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> Indonesia</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <h3>Bali Paradise</h3>
+                        <p>Immerse yourself in tranquil temple gates, green terraced rice fields, and pristine sandy beaches.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="bali">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Switzerland -->
+                <div class="destination-card" data-id="switzerland">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80" alt="Swiss Alps, Switzerland">
+                        <div class="dest-tag">Alpine</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> Switzerland</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 5.0</span>
+                        </div>
+                        <h3>Swiss Alps</h3>
+                        <p>Walk among the clouds, ski down pristine glaciers, and experience charming traditional chalets.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="switzerland">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Dubai -->
+                <div class="destination-card" data-id="dubai">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai, UAE">
+                        <div class="dest-tag">Modern</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> UAE</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                        <h3>Dubai Skyline</h3>
+                        <p>Witness the architectural marvels, luxury shopping malls, and thrilling desert dune safaris.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="dubai">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Maldives -->
+                <div class="destination-card" data-id="maldives">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80" alt="Maldives Islands">
+                        <div class="dest-tag">Luxury</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> Maldives</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <h3>Maldives Retreat</h3>
+                        <p>Relax in ultra-luxurious overwater bungalows perched above incredibly clear turquoise seas.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="maldives">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="destination-card" data-id="paris">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Paris, France">
+                        <div class="dest-tag">Romance</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> France</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.7</span>
+                        </div>
+                        <h3>Parisian Charm</h3>
+                        <p>Stroll along the historic Seine, admire world-famous art museums, and enjoy cozy sidewalk cafes.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="paris">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Japan -->
+                <div class="destination-card" data-id="japan">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Kyoto, Japan">
+                        <div class="dest-tag">Culture</div>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span class="dest-location"><i class="fa-solid fa-map-pin"></i> Japan</span>
+                            <span class="dest-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <h3>Kyoto & Tokyo</h3>
+                        <p>Bridge the gap between timeless temple shrines and the neon skyscrapers of modern Tokyo.</p>
+                        <button class="btn btn-text open-details-btn" data-dest="japan">Explore Details <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         TOUR PACKAGES SECTION
+         ========================================== -->
+    <section id="packages" class="packages-section py-120">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Offers</span>
+                <h2 class="section-title">Special Tour Packages</h2>
+                <p class="section-intro">Choose a curated experience category that aligns perfectly with your holiday style.</p>
+            </div>
+
+            <!-- Interactive Filter Tabs -->
+            <div class="package-filters">
+                <button class="filter-btn active" data-filter="all">All Packages</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="family">Family</button>
+                <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
+                <button class="filter-btn" data-filter="solo">Solo Travel</button>
+                <button class="filter-btn" data-filter="budget">Budget</button>
+            </div>
+
+            <div class="packages-grid" id="packages-grid">
+                <!-- Adventure Package -->
+                <div class="package-card" data-category="adventure">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=800&q=80" alt="Adventure Hiking">
+                        <span class="package-badge">Adventure</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+                            <span><i class="fa-solid fa-user-group"></i> Max 12</span>
+                        </div>
+                        <h3>Alpine Trekking Challenge</h3>
+                        <p class="package-desc">Climb rugged ridges, pass shimmering lakes, and camp under the alpine stars. Perfect for thrill-seekers.</p>
+                        <ul class="package-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> Guided glacier climbs</li>
+                            <li><i class="fa-solid fa-circle-check"></i> All safety gear included</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Cozy mountain cabin stays</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="price-container">
+                                <span class="price-lbl">Starts from</span>
+                                <span class="price-val" data-price="1499">$1,499</span>
+                            </div>
+                            <button class="btn btn-primary book-pkg-btn" data-package="Alpine Trekking Challenge" data-base-price="1499">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Package -->
+                <div class="package-card" data-category="family">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Family Beach Vacation">
+                        <span class="package-badge">Family</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                            <span><i class="fa-solid fa-user-group"></i> Max 20</span>
+                        </div>
+                        <h3>Tropical Family Discovery</h3>
+                        <p class="package-desc">Fun for all ages: crystal-clear swimming lagoons, historical temple exploration, and kid-friendly safaris.</p>
+                        <ul class="package-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> 5-star family resort</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Professional childcare available</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Dynamic theme park passes</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="price-container">
+                                <span class="price-lbl">Starts from</span>
+                                <span class="price-val" data-price="2199">$2,199</span>
+                            </div>
+                            <button class="btn btn-primary book-pkg-btn" data-package="Tropical Family Discovery" data-base-price="2199">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honeymoon Package -->
+                <div class="package-card" data-category="honeymoon">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80" alt="Honeymoon Escape">
+                        <span class="package-badge">Honeymoon</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span><i class="fa-regular fa-clock"></i> 6 Days / 5 Nights</span>
+                            <span><i class="fa-solid fa-user-group"></i> Max 2 (Private)</span>
+                        </div>
+                        <h3>Maldives Romance Sanctuary</h3>
+                        <p class="package-desc">Ultra-private overwater luxury villas, twilight beach dining, and couple spa treatments in paradise.</p>
+                        <ul class="package-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> Champagne arrival & flower decor</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Floating breakfast in private pool</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Scenic private sunset cruise</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="price-container">
+                                <span class="price-lbl">Starts from</span>
+                                <span class="price-val" data-price="3499">$3,499</span>
+                            </div>
+                            <button class="btn btn-primary book-pkg-btn" data-package="Maldives Romance Sanctuary" data-base-price="3499">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Solo Travel Package -->
+                <div class="package-card" data-category="solo">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Solo traveler in Japan">
+                        <span class="package-badge">Solo Travel</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span><i class="fa-regular fa-clock"></i> 10 Days / 9 Nights</span>
+                            <span><i class="fa-solid fa-user-group"></i> Max 10</span>
+                        </div>
+                        <h3>Japan Cultural Wanderer</h3>
+                        <p class="package-desc">Navigate neon-lit streets, taste local culinary gems, and experience zen temple stays with fellow travelers.</p>
+                        <ul class="package-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> Solo-friendly single occupancy</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Guided street-food tours</li>
+                            <li><i class="fa-solid fa-circle-check"></i> High-speed Shinkansen pass</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="price-container">
+                                <span class="price-lbl">Starts from</span>
+                                <span class="price-val" data-price="2599">$2,599</span>
+                            </div>
+                            <button class="btn btn-primary book-pkg-btn" data-package="Japan Cultural Wanderer" data-base-price="2599">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Budget Package -->
+                <div class="package-card" data-category="budget">
+                    <div class="package-img">
+                        <img src="https://images.unsplash.com/photo-1509316975850-ff9c5edd0cd9?auto=format&fit=crop&w=800&q=80" alt="Budget Desert Trip">
+                        <span class="package-badge">Budget</span>
+                    </div>
+                    <div class="package-body">
+                        <div class="package-meta">
+                            <span><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+                            <span><i class="fa-solid fa-user-group"></i> Max 15</span>
+                        </div>
+                        <h3>Desert Adventure Explorer</h3>
+                        <p class="package-desc">Experience shifting dunes, camel excursions, and star-lit night camps in Dubai without breaking the bank.</p>
+                        <ul class="package-highlights">
+                            <li><i class="fa-solid fa-circle-check"></i> Affordable cozy desert camp</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Local meals included</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Thrilling dune bashing</li>
+                        </ul>
+                        <div class="package-footer">
+                            <div class="price-container">
+                                <span class="price-lbl">Starts from</span>
+                                <span class="price-val" data-price="799">$799</span>
+                            </div>
+                            <button class="btn btn-primary book-pkg-btn" data-package="Desert Adventure Explorer" data-base-price="799">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WHY CHOOSE US SECTION
+         ========================================== -->
+    <section id="why-choose-us" class="why-section py-120 bg-dark text-white">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle light">Core Values</span>
+                <h2 class="section-title text-white">Why Choose WanderVista?</h2>
+                <p class="section-intro text-slate">We dedicate ourselves to offering high-value journeys that ensure your total comfort and safety.</p>
+            </div>
+
+            <div class="why-grid">
+                <!-- Affordable Pricing -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3>Affordable Pricing</h3>
+                    <p>We work directly with local vendors to cut middle-man fees, passing maximum value savings directly to you.</p>
+                </div>
+
+                <!-- Experienced Guides -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3>Experienced Guides</h3>
+                    <p>Our multilingual guides possess deep historical and geographical knowledge of their native lands.</p>
+                </div>
+
+                <!-- 24/7 Support -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3>24/7 Global Support</h3>
+                    <p>We remain available day and night to answer questions, handle flight delays, or provide local emergency aid.</p>
+                </div>
+
+                <!-- Safe and Comfortable Travel -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Safe & Comfortable</h3>
+                    <p>From high-quality vehicles to certified boutique hotels, we put safety and relaxation at the forefront.</p>
+                </div>
+
+                <!-- Customized Packages -->
+                <div class="why-card">
+                    <div class="why-icon-box">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3>Customized Packages</h3>
+                    <p>We modify dates, itineraries, and lodging levels to build a custom journey matching your specific wishes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CUSTOMER TESTIMONIALS
+         ========================================== -->
+    <section id="testimonials" class="testimonials-section py-120 bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Feedbacks</span>
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <p class="section-intro">Read the honest reviews written by travelers who completed their trips with us.</p>
+            </div>
+
+            <!-- Slider Container -->
+            <div class="testimonials-slider-wrapper">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card-inner">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Our honeymoon in the Maldives was literally a dream come true. The private sunset cruise WanderVista arranged was breathtaking, and the details were handled flawlessly. Will definitely book again!"</p>
+                            <div class="traveler-meta">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Emily Watson" class="avatar">
+                                <div class="traveler-details">
+                                    <h4 class="traveler-name">Emily Watson</h4>
+                                    <span class="traveler-trip">Maldives Romance Sanctuary</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card-inner">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <p class="review-text">"The Alpine Trekking trip was demanding but exceptionally structured. Our mountain guide was knowledgeable, safety-focused, and highly encouraging. The views were worth every drop of sweat!"</p>
+                            <div class="traveler-meta">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Marcus Thompson" class="avatar">
+                                <div class="traveler-details">
+                                    <h4 class="traveler-name">Marcus Thompson</h4>
+                                    <span class="traveler-trip">Alpine Trekking Challenge</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card-inner">
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="review-text">"Traveling solo in Japan felt daunting, but the cultural wanderer package gave me safety while allowing personal exploration. Tasting real street food in Tokyo with a local guide was amazing."</p>
+                            <div class="traveler-meta">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Sophia Lin" class="avatar">
+                                <div class="traveler-details">
+                                    <h4 class="traveler-name">Sophia Lin</h4>
+                                    <span class="traveler-trip">Japan Cultural Wanderer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="slide-prev" aria-label="Previous Review"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="slider-dots">
+                        <!-- Dots populated dynamically -->
+                    </div>
+                    <button class="slider-btn next-btn" id="slide-next" aria-label="Next Review"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         GALLERY SECTION
+         ========================================== -->
+    <section id="gallery" class="gallery-section py-120">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Visuals</span>
+                <h2 class="section-title">Wander Vista Gallery</h2>
+                <p class="section-intro">Click on any photo to launch the full-screen interactive view and inspect the details of our scenic treks.</p>
+            </div>
+
+            <!-- Image Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=800&q=80" alt="Mountain Trekker">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Mountain Highs</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Tropical Sunset">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Golden Beaches</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1499856871958-5b9647a6406a?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1499856871958-5b9647a6406a?auto=format&fit=crop&w=800&q=80" alt="Parisian Street">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Paris Streets</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="Green Forest Path">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Mystic Forests</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1509316975850-ff9c5edd0cd9?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1509316975850-ff9c5edd0cd9?auto=format&fit=crop&w=800&q=80" alt="Desert Dunes">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Desert Horizons</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="https://images.unsplash.com/photo-1482862549707-f63cb32c5fd9?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1482862549707-f63cb32c5fd9?auto=format&fit=crop&w=800&q=80" alt="Snow Cabin">
+                    <div class="gallery-hover">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>Alpine Cabins</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         TRAVEL BLOG SECTION
+         ========================================== -->
+    <section id="blog" class="blog-section py-120 bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Articles</span>
+                <h2 class="section-title">The Wanderer Blog</h2>
+                <p class="section-intro">Pick up travel hacks, professional packing tips, and local secrets before heading out.</p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Solo Traveler Guide">
+                        <span class="blog-date">June 15, 2026</span>
+                    </div>
+                    <div class="blog-body">
+                        <span class="blog-cat">Travel Tips</span>
+                        <h3>10 Essential Tips for Solo Travelers</h3>
+                        <p>Learn how to stay safe, take great photos alone, keep your documents secure, and make friend groups while wandering the globe.</p>
+                        <a href="#blog" class="blog-link read-article-btn" data-article="1">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1532274402911-5a369e4c4bb5?auto=format&fit=crop&w=800&q=80" alt="Scenic trains in Switzerland">
+                        <span class="blog-date">May 28, 2026</span>
+                    </div>
+                    <div class="blog-body">
+                        <span class="blog-cat">Destinations</span>
+                        <h3>Switzerland's Scenic Train Guide</h3>
+                        <p>An inside review of the Glacier Express, the Bernina Express, and budget-friendly passes to traverse Swiss peaks on rails.</p>
+                        <a href="#blog" class="blog-link read-article-btn" data-article="2">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Kyoto street food">
+                        <span class="blog-date">May 10, 2026</span>
+                    </div>
+                    <div class="blog-body">
+                        <span class="blog-cat">Food Culture</span>
+                        <h3>Kyoto's Hidden Alley Food Guide</h3>
+                        <p>A culinary map to Kyoto's back alleys, showcasing secret places for authentic ramen, takoyaki, and matcha delicacies.</p>
+                        <a href="#blog" class="blog-link read-article-btn" data-article="3">Read Full Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section id="contact" class="contact-section py-120">
+        <div class="container">
+            <div class="contact-box-wrapper">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <p class="contact-subtitle">Have questions about a destination or customized packages? Reach out, and our experts will help plan your itinerary.</p>
+                        
+                        <ul class="contact-details-list">
+                            <li>
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-text">
+                                    <span>Call Us</span>
+                                    <a href="tel:+18005550199">+1 (800) 555-0199</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <span>Email Support</span>
+                                    <a href="mailto:support@wandervista.com">support@wandervista.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-text">
+                                    <span>Head Office</span>
+                                    <span>100 Adventure Plaza, Suite 400, Denver, CO 80202</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="social-channels">
+                            <span>Follow Us</span>
+                            <div class="social-icons">
+                                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card">
+                        <h3>Send Us a Message</h3>
+                        <form id="contact-form" class="styled-form" novalidate>
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="err-name">Please enter your full name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="err-email">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <input type="text" id="contact-subject" name="subject" placeholder="Custom tour inquiry" required>
+                                <span class="error-msg" id="err-subject">Please enter a subject.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Your Message</label>
+                                <textarea id="contact-message" name="message" rows="5" placeholder="Share your holiday plans or ask a question..." required></textarea>
+                                <span class="error-msg" id="err-message">Please write a message.</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-grid">
+                <!-- Branding -->
+                <div class="footer-widget brand-widget">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon"><i class="fa-solid fa-compass"></i></span>
+                        <span class="logo-text">Wander<span>Vista</span></span>
+                    </a>
+                    <p>We are a dedicated group of travel lovers crafting customized, safe, and comfortable itineraries across the world since 2011.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-widget links-widget">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Tour Packages</a></li>
+                        <li><a href="#why-choose-us">Why Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Destinations -->
+                <div class="footer-widget links-widget">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#destinations">Bali Retreat</a></li>
+                        <li><a href="#destinations">Swiss Alps</a></li>
+                        <li><a href="#destinations">Dubai Skyline</a></li>
+                        <li><a href="#destinations">Maldives Escape</a></li>
+                        <li><a href="#destinations">Paris Romance</a></li>
+                        <li><a href="#destinations">Japan Culture</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer-widget newsletter-widget">
+                    <h4>Our Newsletter</h4>
+                    <p>Get exclusive travel discounts, destination guides, and stories delivered to your inbox.</p>
+                    <form id="newsletter-form" class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required aria-label="Email address for newsletter">
+                        <button type="submit" class="btn btn-accent" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p class="copyright">&copy; 2026 WanderVista Ltd. All rights reserved. Designed for premium travel experiences.</p>
+                <div class="footer-policies">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         MODALS & OVERLAYS
+         ========================================== -->
+
+    <!-- 1. Destination Details Modal -->
+    <div class="modal-overlay" id="details-modal">
+        <div class="modal-card modal-large">
+            <button class="modal-close-btn" id="close-details-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body-content" id="details-modal-body">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Booking Calculator Modal -->
+    <div class="modal-overlay" id="booking-modal">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="close-booking-modal" aria-label="Close booking modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="booking-modal-header">
+                <h2>Book Your Adventure</h2>
+                <p>Complete the form to calculate pricing and secure your reservation details.</p>
+            </div>
+            
+            <form id="booking-calculator-form" class="styled-form">
+                <div class="form-group">
+                    <label for="book-package">Selected Package</label>
+                    <select id="book-package" required>
+                        <option value="Alpine Trekking Challenge" data-price="1499">Alpine Trekking Challenge ($1,499)</option>
+                        <option value="Tropical Family Discovery" data-price="2199">Tropical Family Discovery ($2,199)</option>
+                        <option value="Maldives Romance Sanctuary" data-price="3499">Maldives Romance Sanctuary ($3,499)</option>
+                        <option value="Japan Cultural Wanderer" data-price="2599">Japan Cultural Wanderer ($2,599)</option>
+                        <option value="Desert Adventure Explorer" data-price="799">Desert Adventure Explorer ($799)</option>
+                        <!-- Destinations -->
+                        <option value="Bali Paradise Tour" data-price="1299">Bali Paradise Tour ($1,299)</option>
+                        <option value="Swiss Alps Retreat" data-price="1899">Swiss Alps Retreat ($1,899)</option>
+                        <option value="Dubai Explorer Tour" data-price="1599">Dubai Explorer Tour ($1,599)</option>
+                        <option value="Maldives Luxury Tour" data-price="2999">Maldives Luxury Tour ($2,999)</option>
+                        <option value="Paris Romance Tour" data-price="1799">Paris Romance Tour ($1,799)</option>
+                        <option value="Japan Ancient & Modern Tour" data-price="2399">Japan Ancient & Modern Tour ($2,399)</option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group col-6">
+                        <label for="book-date">Travel Date</label>
+                        <input type="date" id="book-date" required>
+                    </div>
+                    <div class="form-group col-6">
+                        <label for="book-guests">No. of Guests</label>
+                        <input type="number" id="book-guests" min="1" max="10" value="2" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-6">
+                        <label for="book-name">Name</label>
+                        <input type="text" id="book-name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group col-6">
+                        <label for="book-email">Email</label>
+                        <input type="email" id="book-email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+
+                <!-- Dynamic Cost Summary Card -->
+                <div class="cost-summary-card">
+                    <div class="cost-line">
+                        <span>Base Price (per person):</span>
+                        <span id="summary-base-price">$0.00</span>
+                    </div>
+                    <div class="cost-line">
+                        <span>Guests:</span>
+                        <span id="summary-guests">0</span>
+                    </div>
+                    <div class="cost-line subtotal">
+                        <span>Subtotal:</span>
+                        <span id="summary-subtotal">$0.00</span>
+                    </div>
+                    <div class="cost-line tax">
+                        <span>Local Taxes & Fees (10%):</span>
+                        <span id="summary-tax">$0.00</span>
+                    </div>
+                    <hr>
+                    <div class="cost-line total">
+                        <span>Estimated Total Cost:</span>
+                        <span id="summary-total">$0.00</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Confirm Reservation <i class="fa-solid fa-circle-check"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. Full Screen Lightbox Modal -->
+    <div class="modal-overlay" id="lightbox-modal">
+        <div class="lightbox-container">
+            <button class="lightbox-close" id="close-lightbox" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+            <button class="lightbox-arrow arrow-left" id="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="lightbox-image-wrapper">
+                <img id="lightbox-img" src="" alt="Enlarged gallery view">
+                <p id="lightbox-caption"></p>
+            </div>
+            <button class="lightbox-arrow arrow-right" id="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- 4. Global Toast / Notification Banner -->
+    <div class="toast-notification" id="toast-banner">
+        <div class="toast-content">
+            <i class="fa-solid fa-circle-check toast-icon"></i>
+            <div class="toast-text">
+                <h4 id="toast-title">Success</h4>
+                <p id="toast-message">Your message has been sent successfully!</p>
+            </div>
+        </div>
+        <button class="toast-close" id="close-toast"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- JavaScript Execution -->
+    <script src="app.js"></script>
+</body>
+</html>
